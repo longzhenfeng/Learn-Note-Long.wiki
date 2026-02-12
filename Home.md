@@ -45,17 +45,13 @@ Learn Note Long 是一个全栈开发学习笔记项目，记录了 Node.js、Ex
 
 ## 🚀 快速开始
 
-访问 [快速开始指南](./Quick-Start.md) 了解如何在本地运行项目。
+访问 [快速开始指南](Quick-Start) 了解如何在本地运行项目。
 
 ## 📝 Wiki 导航
 
-- [项目架构](./Project-Architecture.md)
-- [快速开始](./Quick-Start.md)
-- [开发指南](./Development-Guide.md)
-- [部署指南](./Deployment-Guide.md)
-- [主题自定义](./Theme-Customization.md)
-- [贡献指南](./Contributing.md)
-- [常见问题](./FAQ.md)
+- [快速开始](Quick-Start)
+- [部署指南](Deployment-Guide)
+- [主题自定义](Theme-Customization)
 
 ## 🤝 贡献
 
