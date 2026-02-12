@@ -117,6 +117,6 @@ nvm use
 
 ## 下一步
 
-- 阅读 [开发指南](./Development-Guide.md) 了解如何贡献代码
-- 查看 [项目架构](./Project-Architecture.md) 了解项目结构
-- 浏览 [主题自定义](./Theme-Customization.md) 学习如何定制主题
+- 查看 [部署指南](Deployment-Guide) 了解如何部署项目
+- 浏览 [主题自定义](Theme-Customization) 学习如何定制主题
+- 返回 [Wiki 首页](Home) 查看更多文档
